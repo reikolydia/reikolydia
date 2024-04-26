@@ -22,8 +22,8 @@
 
 ### 💡 &nbsp;Featured Repositories!
 
-[![Windows Terminal Themes](https://github-readme-stats.vercel.app/api/pin/?username=reikolydia&repo=Windows-Terminal-Themes&theme=radical)](https://github.com/reikolydia/Windows-Terminal-Themes)
-[![RaspberryPi4 LTE](https://github-readme-stats.vercel.app/api/pin/?username=reikolydia&repo=RBPi4-LTE_RASPBIAN-LITE&theme=radical)](https://github.com/reikolydia/RBPi4-LTE_RASPBIAN-LITE)
+[![Gemini Pro CLI](https://github-readme-stats.vercel.app/api/pin/?username=reikolydia&repo=gemini-pro-cli&theme=radical)](https://github.com/reikolydia/gemini-pro-cli)
+[![WhatsApp Gemini Bot](https://github-readme-stats.vercel.app/api/pin/?username=reikolydia&repo=whatsapp-gemini-bot&theme=radical)](https://github.com/reikolydia/whatsapp-gemini-bot)
 
 ---
 
