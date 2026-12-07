@@ -31,7 +31,7 @@
 
 ![](https://komarev.com/ghpvc/?username=reikolydia&color=ff69b4&style=flat-square)
 
-- 🔭 - I’m currently working on: <b>Designing a VTOL multi jet engine drone <i>(craft?)</i></b>
+- 🔭 - I’m currently working on: <b>EXOTESSER</b> - <i>Exotesser Xeromorphs Occluded Tessers Enumerating Spatial Singularities' Entangled Resonances</i>
 - 🌱 - I’m currently learning: <b>ARTIFICIAL INTELLIGENCE</b>
 
 <br>
