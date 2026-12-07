@@ -48,6 +48,7 @@
 
 ![Python](https://img.shields.io/badge/-Python-05122A?style=for-the-badge&logo=python)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=for-the-badge&logo=javascript)
+![Java](https://img.shields.io/badge/-Java-05122A?style=for-the-badge&logo=java)
 ![C](https://img.shields.io/badge/-C-05122A?style=for-the-badge&logo=C&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/-C++-05122A?style=for-the-badge&logo=C%2B%2B&logoColor=00599C)
 ![HTML](https://img.shields.io/badge/-HTML-05122A?style=for-the-badge&logo=HTML5)
