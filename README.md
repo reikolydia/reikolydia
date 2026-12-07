@@ -36,8 +36,8 @@
 
 <br>
 
-- 💡 - A highly motivated and adaptable individual capable of handling many different situations and problems.
-- ⚡ - I'm also a quick learner and very much enjoy taking up new challenges to solve all sorts of problems.
+- 💡 - A Mechatronics & Robotics Engineer specializing in the 'Safety-Critical Integrity' of autonomous systems.
+- ⚡ - I bridge the gap between physical machines and digital logic to ensure autonomous environments operate with absolute truth.
 - 💻 - A firm believer that computers should work for us, and not the other way around!
 
 <br>
